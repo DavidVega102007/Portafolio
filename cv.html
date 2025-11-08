@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+</head>
+<style>
+    body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.cv-viewer {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+}
+
+.cv-full {
+  width: 90%;
+  max-width: 900px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.cv-full:hover {
+  transform: scale(1.01);
+}
+
+.back-btn {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  background-color: #100149;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.back-btn:hover {
+  background-color: #070183;
+  transform: translateY(-2px);
+}
+
+</style>
+<body>
+
+    <button class="back-btn" onclick="window.location.href='index.html'">← Volver</button>
+    <div class="cv-viewer">
+  
+  <img src="img/Black White Minimalist CV Resume.png" alt="CV completo" class="cv-full">
+</div>
+
+</body>
+</html>
